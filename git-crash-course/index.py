@@ -8,3 +8,7 @@ def sayname():
 
 # def isabout18():
 #     return age>=18
+
+def newfn():
+    print("hey I am new fn")
+    
