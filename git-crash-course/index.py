@@ -1,7 +1,10 @@
 age=22
-name="Sai"
+name1="Sai"
 print(age)
-print(name)
+print(name1)
 
 def sayname():
-    print("name is " +name)
+    print("name is " +name1)
+
+def isabout18():
+    return age>=18
