@@ -17,4 +17,7 @@ def newfeature():
     
 def  addbod():
     print("this is dob")
+
+def age():
+    print("show my age")
     
