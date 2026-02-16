@@ -14,3 +14,7 @@ def newfn():
     
 def newfeature():
     print("this is new feature")
+    
+def  addbod():
+    print("this is dob")
+    
