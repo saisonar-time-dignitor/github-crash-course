@@ -12,3 +12,5 @@ def sayname():
 def newfn():
     print("hey I am new fn")
     
+def newfeature():
+    print("this is new feature")
